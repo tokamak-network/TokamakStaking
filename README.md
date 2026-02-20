@@ -36,7 +36,7 @@ You can host TONStaking in local environment. Please follow this guide.
 ## Community hosted links
 
 Following links are hosted by a community member and are not endorsed by us. Use at your own risk; we do not provide any guarantee or support for using these links.
-- [Community hosted](https://staking-community-version-pcfu.vercel.app/)
+- [Community hosted](https://staking-community-version.vercel.app/)
 
 
 ## Contributing
