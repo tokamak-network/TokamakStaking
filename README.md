@@ -33,10 +33,10 @@ All repositories related to development for TokamakStaking are provided here. Pl
 You can host TONStaking in local environment. Please follow this guide. 
 - [Staking community version](https://github.com/tokamak-network/staking-community-version)
 
-## Community hosted links
+## Hosted community version
 
-Following links are hosted by a community member and are not endorsed by us. Use at your own risk; we do not provide any guarantee or support for using these links.
-- [Community hosted](https://staking.tokamak.network/)
+Tokamak Network hosts the community version at the link below for convenience. It is provided as is, without any warranty. Use it at your own risk.
+- [staking.tokamak.network](https://staking.tokamak.network/)
 
 
 ## Contributing
